@@ -16,28 +16,40 @@ A Streamlit application for viewing live earthquake data, managing records, and 
 
 ## Project structure
 
+The runnable application is nested in the Week 12 coursework folder, rather than at the repository root:
+
 ```text
 CST1510_CW2/
-  main.py
-  fetch_data.py
-  load_data.py
-  app_model/
-  pages/
-  tests/
-  DATA/
-  requirements.txt
-  README.md
-  .streamlit/secrets.toml.example
+  Week 12 - Intelligence and Deployment/
+    Week 12 - Intelligence and Deployment/
+      Week 12 - Intelligence and Deployment/
+        DEMO/
+          project/
+            main.py
+            fetch_data.py
+            load_data.py
+            app_model/
+            pages/
+            tests/
+            DATA/
+            requirements.txt
+            README.md
+            .streamlit/secrets.toml.example
 ```
 
-## Setup
+## Setup and run
+
+From the repository root, enter the application folder, then install dependencies and start the app:
 
 ```powershell
+Set-Location -LiteralPath "Week 12 - Intelligence and Deployment\Week 12 - Intelligence and Deployment\Week 12 - Intelligence and Deployment\DEMO\project"
 python -m pip install -r requirements.txt
 python fetch_data.py
 python load_data.py
 streamlit run main.py
 ```
+
+The commands above use paths relative to the application folder. Run the tests from that folder as well.
 
 ## AI configuration
 
